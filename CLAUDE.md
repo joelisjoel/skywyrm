@@ -22,6 +22,23 @@ are in `notes/MULTIPLAYER.md`.
   before measuring anything else.
 - It's played on PCs and phones, so check that new UI works at phone width.
 
+## House style
+
+Joel's shared style lives in the site repo, under `style/`
+(https://github.com/joelisjoel/joelisjoel.github.io/tree/main/style). Current
+version: `20261128a`. Expectations are in `style/README.md` there: projects
+become consistent eventually, and what works stays.
+
+- **Skywyrm keeps its own look and sound.** The game UI, the dragon render,
+  the music and the Mandarin announcer voice (`notes/voice/`) are its own
+  and work; don't restyle them toward the house style.
+- **Use the house style for what leaves the game:** promo and trailer
+  videos (`style/video/`, `audio/`, `voice/`) and anything shown on
+  joelisjoel.org (`style/web/`).
+- If Skywyrm invents something worth reusing elsewhere (the voice chain's
+  loudness and EQ steps, phone controls), propose it for the next style
+  version in the site repo rather than copying it into other projects.
+
 ## Code map
 
 - `site/js/sim.js` (exported through `shared.js`) runs in the browser *and*
